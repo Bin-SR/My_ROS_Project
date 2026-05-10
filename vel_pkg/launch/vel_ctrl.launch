@@ -1,0 +1,3 @@
+<launch>
+    <node pkg = "vel_node" type = "vel_cmd" name = "vel_cmd"/>
+</launch>
