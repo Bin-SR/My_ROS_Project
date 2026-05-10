@@ -1,0 +1,5 @@
+<launch>
+    <node pkg="ssr_pkg" type="Wave_node.py" name="Wave_node"/>
+    <node pkg="ssr_pkg" type="Wave_s_node.py" name="Wave_s_node"/>
+    <node pkg="atr_pkg" type="Receive_node.py" name="Receive_node" launch-prefix = "gnome-terminal -e"/>
+</launch>

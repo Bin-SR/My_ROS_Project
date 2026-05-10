@@ -1,0 +1,5 @@
+<launch>
+    <node pkg = "ssr_pkg" type = "Wave_node" name = "Wave_node"/>
+    <node pkg = "ssr_pkg" type = "Wave_s_node" name = "Wave_s_node" launch-prefix = "gnome-terminal -e"/>
+    <node pkg = "atr_pkg" type = "Receive_node" name = "Receive_node" output = "screen" />
+</launch>
